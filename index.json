@@ -21,6 +21,28 @@
       "minAppVersion": "0.3.1",
       "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/fans-1.0.0/Fans-1.0.0.zip",
       "sha256": "b3174eb6f5d951d97db1c56a8c7c73f34b8e21e31f4354024aff04da134ed789"
+    },
+    {
+      "id": "com.swondi.cutout.addon.clipboard",
+      "name": "Clipboard",
+      "version": "1.0.0",
+      "summary": "A history of what you copy: text, links, images and files, with search, pins and care for private text.",
+      "symbol": "doc.on.clipboard.fill",
+      "apiVersion": 1,
+      "minAppVersion": "0.3.1",
+      "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/clipboard-1.0.0/Clipboard-1.0.0.zip",
+      "sha256": "8b0e27d55b5b001187fe19e788064d179c51e1d7e9b43a5d44cd6c7a9d9d896a"
+    },
+    {
+      "id": "com.swondi.cutout.addon.passwords",
+      "name": "Passwords",
+      "version": "1.0.0",
+      "summary": "An encrypted password vault that opens with Touch ID or a YubiKey, right in the island.",
+      "symbol": "key.fill",
+      "apiVersion": 1,
+      "minAppVersion": "0.3.1",
+      "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/passwords-1.0.0/Passwords-1.0.0.zip",
+      "sha256": "099413df2179c97b89e0fc09f213c5a744ac78a3ac648e2d5c0cb0fcd934db49"
     }
   ]
 }
