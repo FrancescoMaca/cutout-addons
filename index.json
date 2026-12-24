@@ -4,7 +4,7 @@
       "id": "com.swondi.cutout.addon.spotlight",
       "name": "Spotlight",
       "version": "1.0.0",
-      "summary": "Your own search on ⌘Space: apps, files, iPhone apps, the web, and a calculator that solves equations.",
+      "summary": "Your own search on \u2318Space: apps, files, iPhone apps, the web, and a calculator that solves equations.",
       "symbol": "magnifyingglass",
       "apiVersion": 1,
       "minAppVersion": "0.3.1",
@@ -36,13 +36,13 @@
     {
       "id": "com.swondi.cutout.addon.passwords",
       "name": "Passwords",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "An encrypted password vault that opens with Touch ID or a YubiKey, right in the island.",
       "symbol": "key.fill",
       "apiVersion": 1,
       "minAppVersion": "0.3.1",
-      "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/passwords-1.0.0/Passwords-1.0.0.zip",
-      "sha256": "099413df2179c97b89e0fc09f213c5a744ac78a3ac648e2d5c0cb0fcd934db49"
+      "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/passwords-1.0.1/Passwords-1.0.1.zip",
+      "sha256": "f8ceb93d20b96e8c3cd8838f62272c24c1006c17e504c2bfe56a9a9cfef82090"
     }
   ]
 }
