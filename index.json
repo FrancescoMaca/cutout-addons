@@ -1,0 +1,15 @@
+{
+  "addons": [
+    {
+      "id": "com.swondi.cutout.addon.spotlight",
+      "name": "Spotlight",
+      "version": "1.0.0",
+      "summary": "Your own search on ⌘Space: apps, files, iPhone apps, the web, and a calculator that solves equations.",
+      "symbol": "magnifyingglass",
+      "apiVersion": 1,
+      "minAppVersion": "0.3.1",
+      "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/spotlight-1.0.0/Spotlight-1.0.0.zip",
+      "sha256": "d71812ce6835a91b463ecde6f076fb6d5605966acbf3150fe925d8c918a826bb"
+    }
+  ]
+}
