@@ -47,13 +47,13 @@
     {
       "id": "com.swondi.cutout.addon.audiomixer",
       "name": "Audio Mixer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Give each player its own volume and its own speakers from the music page. It routes an app's sound through Cutout, so leave it out if you record or produce audio.",
       "symbol": "slider.vertical.3",
       "apiVersion": 1,
       "minAppVersion": "0.4.1",
-      "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/audiomixer-1.0.0/AudioMixer-1.0.0.zip",
-      "sha256": "b7f1a8b087e7926226298a3a98a6654134130dd76769f613aac2649d59c802df",
+      "url": "https://github.com/FrancescoMaca/cutout-addons/releases/download/audiomixer-1.0.1/AudioMixer-1.0.1.zip",
+      "sha256": "54a70dd82ce3e6107d4a51ec330e10503c235578a79a3011f3e3f76503ecbfac",
       "beta": true
     }
   ]
